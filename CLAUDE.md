@@ -1,5 +1,7 @@
 # Migration Hub — CLAUDE.md
 
+> **The migration is finished (checked 2026-12-21) and this repository is an archive.** Don't start a new page from the instructions below: each site has its own repository, and the current design system is in the lucafchala.com README. Keep `content/` intact: it is the committed copy of the omg.lol export.
+
 This repo is a **migration reference and hub** for moving Luca F. Chala's personal web presence off omg.lol onto self-hosted Cloudflare Pages. Read `README.md` for full context before doing anything.
 
 ## What this repo is
