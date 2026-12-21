@@ -1,5 +1,7 @@
 # Deploy Guide
 
+> Historical (June 2026). Every site below is already deployed from its own repository.
+
 How to push each `output/` folder to its own GitHub repo and connect it to Cloudflare Pages — **no terminal required**.
 
 ---

@@ -1,10 +1,12 @@
-# TODO
-- [ ] update `.services` section in homepage once all subdomains are live
-- [x] sync `url.lucafchala.com/_redirects` when PURLs are saved from dashboard (dashboard currently only writes `lucafchala.com` + `dash` repos) — or phase out `url.` entirely
-- [x] phase out `url.lucafchala.com` — decide: keep as mirror or remove DNS entry
-- [ ] build `now.lucafchala.com` (source: `content/now/now.md`)
-
 # lucafchala — Migration Hub
+
+> **Status (2026-12-21): migration finished. This repository is an archive.** Everything worth keeping moved to its own repository, and nothing here is deployed. The current map, design system and conventions are in the [hub README](https://github.com/lucafchala/lucafchala.com#readme). The text below is kept as the record of how it was done; where it disagrees with the hub, the hub is right.
+>
+> | Address | Where it ended up |
+> |---|---|
+> | `lucafchala.com`, `dash`, `url`, `paste`, `proof`, `keys` | Live, one repository each |
+> | `now`, `weblog`, `log`, `tildverse` | Discontinued; they redirect to `lucafchala.com/transferring` |
+> | `pictures`, `omg` | No DNS record; photos live at `fotos.lucafchala.com` |
 
 > Part of the [lucafchala.com ecosystem](https://github.com/lucafchala/lucafchala.com#the-ecosystem). For the live network map, shared design system, and conventions, see the [hub README](https://github.com/lucafchala/lucafchala.com#readme).
 
@@ -108,7 +110,7 @@ Ordered by priority. **Start a fresh Claude Code session for each one** — read
 
 ### 🟡 Priority 2 — Linked from homepage, should exist soon
 
-- [ ] **`now.lucafchala.com`** — /now page
+- [x] **`now.lucafchala.com`** — /now page → **discontinued**, redirects to `/transferring`
   - New repo: `lucafchala/now.lucafchala.com`
   - Source: `content/now/now.md` — needs a simple HTML wrapper matching the homepage aesthetic
   - Last updated: May 20, 2026 (still current content)
@@ -126,7 +128,7 @@ Ordered by priority. **Start a fresh Claude Code session for each one** — read
   - Homepage footer already links to `paste.lucafchala.com/pgp` and `/ssh`
   - DNS: update `paste.lucafchala.com` CNAME → Pages project URL
 
-- [ ] **`proof.lucafchala.com`** — Ownership proof
+- [x] **`proof.lucafchala.com`** — Ownership proof → **live**, as a standalone signed page
   - Simplest option: redirect `proof.lucafchala.com` → `paste.lucafchala.com/proof-of-ownership` once paste site is up
   - Or: standalone one-page site serving the PGP-signed proof text
   - Note: `proof-of-ownership.txt` was not committed (was internal — regenerate from PGP key if needed)
@@ -136,25 +138,25 @@ Ordered by priority. **Start a fresh Claude Code session for each one** — read
 
 ### 🟢 Priority 3 — Nice to have, not urgent
 
-- [ ] **`weblog.lucafchala.com`** — Blog
-  - New repo: `lucafchara/weblog.lucafchala.com`
+- [x] **`weblog.lucafchala.com`** — Blog → **discontinued**, redirects to `/transferring`
+  - New repo: `lucafchala/weblog.lucafchala.com`
   - Source: `content/weblog/chatgpt-should-not-have-been-released.md` and `content/weblog/photography-gear.md`
   - Only 2 posts — simple static HTML, index + one page per post
   - Use `content/pastes/camera-gear.txt` for gear list (more up-to-date than the weblog post)
   - DNS: update `weblog.lucafchala.com` CNAME → Pages project URL
 
-- [ ] **`log.lucafchala.com`** — Statuslog
+- [x] **`log.lucafchala.com`** — Statuslog → **discontinued**, redirects to `/transferring`
   - Only 5 old entries (2024), essentially unused
   - Options: skip entirely and remove from homepage, or a simple status page
   - If keeping: simplest is a static HTML page with the 5 entries hardcoded
   - Note: the raw `statuses.json` was not committed (5 entries, all 2024)
 
-- [ ] **`pictures.lucafchala.com`** — Photos
+- [x] **`pictures.lucafchala.com`** — Photos → **DNS removed**
   - The omg.lol account had zero pictures uploaded here
   - Actual photos live at `fotos.lucafchala.com` (separate service, still active)
   - Recommendation: redirect `pictures.lucafchala.com` → `fotos.lucafchala.com`, or remove DNS entry entirely
 
-- [ ] **`tildverse.lucafchala.com`** — Tildeverse
+- [x] **`tildverse.lucafchala.com`** — Tildeverse → **discontinued**, redirects to `/transferring`
   - Was an omg.lol community feature, no independent content
   - Recommendation: redirect to `lucafchala.com` or remove DNS entry
 
@@ -162,13 +164,13 @@ Ordered by priority. **Start a fresh Claude Code session for each one** — read
 
 ### ⚙️ Ongoing / Infrastructure
 
-- [ ] **Homepage cleanup** (after subdomains are rebuilt)
+- [x] **Homepage cleanup** (after subdomains are rebuilt) → done in the lucafchala.com repository
   - Replace `.services` section links for any subdomain not yet live (currently all link to `lucafchala.com` subdomains — correct, just need the targets to exist)
   - Verify `fotos.lucafchala.com` still works (photography link)
   - Add PGP/SSH pastes at `paste.lucafchala.com/pgp` and `/ssh` (footer links point there)
   - Consider adding a `favicon.svg` file to the homepage repo
 
-- [ ] **omg.lucafchala.com** — Admin panel (this repo, currently deployed)
+- [x] **omg.lucafchala.com** — Admin panel → **archived**; no DNS record, replaced by `dash`
   - The proxy to omg.lol API is non-functional (omg.lol is gone)
   - Decision: archive as-is, or repurpose as an admin panel for the new Cloudflare-hosted content
   - If repurposed: backend would write to Cloudflare KV instead of calling omg.lol
@@ -200,7 +202,9 @@ Cloudflare Pages project
 
 ---
 
-## Design System
+## Design System (June 2026, superseded)
+
+> The live values are in the [hub](https://github.com/lucafchala/lucafchala.com#design-system). Two rules changed since: fonts are self-hosted (Google Fonts links break under the zone's CSP), and the subdomains use Inter with a gold accent.
 
 Replicate these values across all pages for visual consistency:
 
@@ -226,7 +230,7 @@ Replicate these values across all pages for visual consistency:
 
 ---
 
-## How to Use This Repo in Future Claude Sessions
+## How to Use This Repo in Future Claude Sessions (historical)
 
 Each subdomain is best done as its own Claude Code session on the web (claude.ai/code).
 
