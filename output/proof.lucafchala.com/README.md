@@ -1,5 +1,7 @@
 # proof.lucafchala.com — scaffold
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: to build.** Scaffold only (README + structure). The page is **not** generated yet.
 
 Proof-of-ownership / identity page. The homepage footer links here three times: **"Prova de propriedade"**, **"Proven.lol ↗"**, and **"Chave PGP ↗"**. The `url` hub grid lists it as **"proof — prova de domínio"**.

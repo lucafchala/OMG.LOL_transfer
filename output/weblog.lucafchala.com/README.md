@@ -1,5 +1,7 @@
 # weblog.lucafchala.com — scaffold
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: to build.** Scaffold only (README + folder structure). Pages are **not** generated yet — write the `index.html` files later.
 
 The blog. Two exported posts. Linked from the homepage **Services** row and the `url` hub grid; the homepage "Equipamento / Camera Gear" link points at `weblog.lucafchala.com/2024/06/photography-gear`.

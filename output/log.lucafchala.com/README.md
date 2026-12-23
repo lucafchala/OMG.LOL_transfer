@@ -1,5 +1,7 @@
 # log.lucafchala.com — scaffold (optional)
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: decide & build.** Scaffold only (README + structure). No files generated yet.
 
 Old statuslog. Only **5 entries, all from 2024** — essentially unused.
