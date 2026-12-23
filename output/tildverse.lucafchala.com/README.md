@@ -1,5 +1,7 @@
 # tildverse.lucafchala.com — scaffold (redirect-only)
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: decide & build.** Scaffold only (README + structure). No files generated yet.
 
 Old omg.lol community ("tildeverse") feature. **No independent content** to migrate.

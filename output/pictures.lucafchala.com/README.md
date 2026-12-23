@@ -1,5 +1,7 @@
 # pictures.lucafchala.com — scaffold (redirect-only)
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: decide & build.** Scaffold only (README + structure). No files generated yet.
 
 Legacy photos subdomain. The omg.lol account had **zero pictures** uploaded here; the real photo service is `fotos.lucafchala.com` (separate, active).

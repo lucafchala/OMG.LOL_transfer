@@ -48,8 +48,7 @@ All content was exported from the omg.lol API on 2026-06-05, one day before expi
 > The raw omg.lol API export (`omg-export/`) is gitignored and lives only in the original export machine. Everything worth keeping has been extracted above.
 
 ### PURLs summary
-- **23 active** redirects in `content/redirects/_redirects`
-- **17 broken** (commented out) — pointed to expired `paste.tucas.me` / `tucas.me`
+- **40 active** redirects in `content/redirects/_redirects`. The 17 that pointed to the expired `paste.tucas.me` / `tucas.me` were fixed during the migration
 - High-traffic active ones: `/piauifut2024`, `/instagram`, `/signal`, `/buymeacoffee`, `/simplex`, `/piauifut2025`
 
 ### Pastes present (5 files)
@@ -262,7 +261,7 @@ content/             Exported omg.lol content (committed, source of truth)
     nirvana-e-a-cultura-do-ultrarromantismo.txt
     vela_f5-2024.txt
   redirects/
-    _redirects       23 active PURLs in Cloudflare Pages format
+    _redirects       40 active PURLs in Cloudflare Pages format
   weblog/
     chatgpt-should-not-have-been-released.md
     photography-gear.md
@@ -288,7 +287,6 @@ output/              Production-ready files for each new repo (created per sessi
 functions/           Original omg.lol admin panel backend
   _lib/
     auth.js          HMAC-SHA256 cookie auth (Web Crypto API, reusable)
-    omg.js           omg.lol API client (now unused)
 scripts/
   export-omg.mjs     Node.js full account export script
   export-omg.bat     Windows batch export (curl)

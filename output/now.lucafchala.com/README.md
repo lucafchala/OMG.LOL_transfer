@@ -1,5 +1,7 @@
 # now.lucafchala.com — scaffold
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: to build.** This folder is a scaffold (README + structure only). The page itself is intentionally **not** generated yet — write `index.html` later.
 
 The `/now` page — a public snapshot of what Luca is currently focused on (a [nownownow.com](https://nownownow.com)-style page). Linked from the homepage **Services** row and the `url` hub grid; polled by `status.lucafchala.com`.

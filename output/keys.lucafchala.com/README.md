@@ -1,5 +1,7 @@
 # keys.lucafchala.com — scaffold
 
+> **History only: don't build from this file.** The migration is over; see the root README for where each site ended up.
+
 > **Status: to build.** Scaffold only (README + structure). The page is **not** generated yet.
 
 Public keys page (SSH + PGP). The homepage footer **"Chave SSH ↗"** points here; the `url` hub grid lists it as **"keys — chaves SSH / PGP"**.
